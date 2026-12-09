@@ -425,5 +425,5 @@ const faq = [["هل يتم تصوير مناسبتي ونشرها؟","لا، إ�
 $("faqList").innerHTML = faq.map(([q,a]) => `<details><summary>${q}</summary><p class="soft">${a}</p></details>`).join("");
 }
 </script>
-</body>
+<script>document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href*="wa.me"]');if(!a||!window.goatcounter||!window.goatcounter.count)return;const sec=a.closest('section[id],footer[id]');window.goatcounter.count({path:'whatsapp-'+(a.id||(sec&&sec.id)||'link'),title:'ضغطة واتساب',event:true});});</script><script data-goatcounter="https://wasefahmalekiah.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body>
 </html>
